@@ -1,5 +1,8 @@
 # pokedex_fullStack
 
+Pokemon Dictionary build with React.js and C# dotnet11
+data are gather thorugh PokeAPI --> https://pokeapi.co/
+
 Set up 
 running backend c#
 --> open command prompt and type below
