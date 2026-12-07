@@ -116,3 +116,195 @@
 2026-12-03 12:34:15.827 +08:00 [INF] Executed endpoint 'backend.Controllers.PokedexController.GetAllPokeApi (backend)'
 2026-12-03 12:34:15.828 +08:00 [INF] HTTP GET /Pokedex/pokeapi responded 200 in 732.0265 ms
 2026-12-03 12:34:15.832 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5096/Pokedex/pokeapi?limit=20&offset=0 - 200 null application/json; charset=utf-8 739.4623ms
+2026-12-03 16:27:23.034 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5096/Pokedex/pokeapi?limit=20&offset=0 - null null
+2026-12-03 16:27:23.052 +08:00 [INF] Executing endpoint 'backend.Controllers.PokedexController.GetAllPokeApi (backend)'
+2026-12-03 16:27:23.053 +08:00 [INF] Route matched with {action = "GetAllPokeApi", controller = "Pokedex"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[backend.Model.PokemonPagedResult]] GetAllPokeApi(Int32, Int32, System.Threading.CancellationToken) on controller backend.Controllers.PokedexController (backend).
+2026-12-03 16:27:23.055 +08:00 [INF] [GetAllPokeApiAsync] Requesting PokéAPI page with Limit=20, Offset=0
+2026-12-03 16:27:23.055 +08:00 [INF] [GetPokemonListAsync] Requesting list from pokemon?limit=20&offset=0
+2026-12-03 16:27:23.056 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon?*
+2026-12-03 16:27:23.057 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon?*
+2026-12-03 16:27:23.138 +08:00 [INF] Received HTTP response headers after 80.5568ms - 200
+2026-12-03 16:27:23.139 +08:00 [INF] End processing HTTP request after 82.683ms - 200
+2026-12-03 16:27:23.140 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/1/
+2026-12-03 16:27:23.140 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/1/
+2026-12-03 16:27:23.141 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/2/
+2026-12-03 16:27:23.142 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/2/
+2026-12-03 16:27:23.143 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/3/
+2026-12-03 16:27:23.143 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/3/
+2026-12-03 16:27:23.144 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/4/
+2026-12-03 16:27:23.144 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/4/
+2026-12-03 16:27:23.145 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/5/
+2026-12-03 16:27:23.146 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/5/
+2026-12-03 16:27:23.146 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/6/
+2026-12-03 16:27:23.147 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/6/
+2026-12-03 16:27:23.148 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/7/
+2026-12-03 16:27:23.148 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/7/
+2026-12-03 16:27:23.149 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/8/
+2026-12-03 16:27:23.150 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/8/
+2026-12-03 16:27:23.150 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/9/
+2026-12-03 16:27:23.151 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/9/
+2026-12-03 16:27:23.152 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/10/
+2026-12-03 16:27:23.152 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/10/
+2026-12-03 16:27:23.153 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/11/
+2026-12-03 16:27:23.153 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/11/
+2026-12-03 16:27:23.154 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/12/
+2026-12-03 16:27:23.155 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/12/
+2026-12-03 16:27:23.156 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/13/
+2026-12-03 16:27:23.157 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/13/
+2026-12-03 16:27:23.158 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/14/
+2026-12-03 16:27:23.158 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/14/
+2026-12-03 16:27:23.159 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/15/
+2026-12-03 16:27:23.160 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/15/
+2026-12-03 16:27:23.161 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/16/
+2026-12-03 16:27:23.162 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/16/
+2026-12-03 16:27:23.162 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/17/
+2026-12-03 16:27:23.163 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/17/
+2026-12-03 16:27:23.164 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/18/
+2026-12-03 16:27:23.165 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/18/
+2026-12-03 16:27:23.166 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/19/
+2026-12-03 16:27:23.167 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/19/
+2026-12-03 16:27:23.167 +08:00 [INF] Received HTTP response headers after 26.3572ms - 200
+2026-12-03 16:27:23.168 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/20/
+2026-12-03 16:27:23.169 +08:00 [INF] End processing HTTP request after 28.8978ms - 200
+2026-12-03 16:27:23.170 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/20/
+2026-12-03 16:27:23.207 +08:00 [INF] Received HTTP response headers after 65.0349ms - 200
+2026-12-03 16:27:23.208 +08:00 [INF] End processing HTTP request after 67.066ms - 200
+2026-12-03 16:27:23.210 +08:00 [INF] Received HTTP response headers after 64.0696ms - 200
+2026-12-03 16:27:23.211 +08:00 [INF] End processing HTTP request after 65.9856ms - 200
+2026-12-03 16:27:23.215 +08:00 [INF] Received HTTP response headers after 70.8724ms - 200
+2026-12-03 16:27:23.215 +08:00 [INF] End processing HTTP request after 73.0001ms - 200
+2026-12-03 16:27:23.226 +08:00 [INF] Received HTTP response headers after 76.1711ms - 200
+2026-12-03 16:27:23.227 +08:00 [INF] End processing HTTP request after 78.1097ms - 200
+2026-12-03 16:27:23.231 +08:00 [INF] Received HTTP response headers after 85.7385ms - 200
+2026-12-03 16:27:23.232 +08:00 [INF] End processing HTTP request after 87.7994ms - 200
+2026-12-03 16:27:23.235 +08:00 [INF] Received HTTP response headers after 87.1555ms - 200
+2026-12-03 16:27:23.236 +08:00 [INF] End processing HTTP request after 89.1156ms - 200
+2026-12-03 16:27:23.239 +08:00 [INF] Received HTTP response headers after 85.2175ms - 200
+2026-12-03 16:27:23.240 +08:00 [INF] End processing HTTP request after 87.3388ms - 200
+2026-12-03 16:27:23.243 +08:00 [INF] Received HTTP response headers after 87.3325ms - 200
+2026-12-03 16:27:23.244 +08:00 [INF] End processing HTTP request after 89.9627ms - 200
+2026-12-03 16:27:23.250 +08:00 [INF] Received HTTP response headers after 100.69ms - 200
+2026-12-03 16:27:23.250 +08:00 [INF] End processing HTTP request after 102.6612ms - 200
+2026-12-03 16:27:23.264 +08:00 [INF] Received HTTP response headers after 111.6055ms - 200
+2026-12-03 16:27:23.265 +08:00 [INF] End processing HTTP request after 113.6183ms - 200
+2026-12-03 16:27:23.266 +08:00 [INF] Received HTTP response headers after 114.7807ms - 200
+2026-12-03 16:27:23.267 +08:00 [INF] End processing HTTP request after 116.7433ms - 200
+2026-12-03 16:27:23.269 +08:00 [INF] Received HTTP response headers after 109.8485ms - 200
+2026-12-03 16:27:23.270 +08:00 [INF] End processing HTTP request after 112.0354ms - 200
+2026-12-03 16:27:23.274 +08:00 [INF] Received HTTP response headers after 111.6088ms - 200
+2026-12-03 16:27:23.275 +08:00 [INF] End processing HTTP request after 113.9335ms - 200
+2026-12-03 16:27:23.278 +08:00 [INF] Received HTTP response headers after 117.414ms - 200
+2026-12-03 16:27:23.279 +08:00 [INF] End processing HTTP request after 119.5971ms - 200
+2026-12-03 16:27:23.286 +08:00 [INF] Received HTTP response headers after 122.0176ms - 200
+2026-12-03 16:27:23.287 +08:00 [INF] End processing HTTP request after 124.424ms - 200
+2026-12-03 16:27:23.290 +08:00 [INF] Received HTTP response headers after 132.7194ms - 200
+2026-12-03 16:27:23.291 +08:00 [INF] End processing HTTP request after 134.9558ms - 200
+2026-12-03 16:27:23.295 +08:00 [INF] Received HTTP response headers after 129.2619ms - 200
+2026-12-03 16:27:23.296 +08:00 [INF] End processing HTTP request after 131.6819ms - 200
+2026-12-03 16:27:23.306 +08:00 [INF] Received HTTP response headers after 138.7458ms - 200
+2026-12-03 16:27:23.307 +08:00 [INF] End processing HTTP request after 141.0712ms - 200
+2026-12-03 16:27:23.332 +08:00 [INF] Received HTTP response headers after 160.7636ms - 200
+2026-12-03 16:27:23.333 +08:00 [INF] End processing HTTP request after 165.0874ms - 200
+2026-12-03 16:27:23.706 +08:00 [INF] [GetPokemonListAsync] Loaded 20/20 details (TotalCount=1351)
+2026-12-03 16:27:23.707 +08:00 [INF] [GetAllPokeApiAsync] Received 20 PokéAPI entries (TotalCount=1351)
+2026-12-03 16:27:23.708 +08:00 [INF] Executing OkObjectResult, writing value of type 'backend.Model.PokemonPagedResult'.
+2026-12-03 16:27:23.709 +08:00 [INF] Executed action backend.Controllers.PokedexController.GetAllPokeApi (backend) in 655.6765ms
+2026-12-03 16:27:23.710 +08:00 [INF] Executed endpoint 'backend.Controllers.PokedexController.GetAllPokeApi (backend)'
+2026-12-03 16:27:23.711 +08:00 [INF] HTTP GET /Pokedex/pokeapi responded 200 in 659.0301 ms
+2026-12-03 16:27:23.712 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5096/Pokedex/pokeapi?limit=20&offset=0 - 200 null application/json; charset=utf-8 678.0856ms
+2026-12-03 16:27:23.712 +08:00 [INF] Request starting HTTP/1.1 GET http://localhost:5096/Pokedex/pokeapi?limit=20&offset=0 - null null
+2026-12-03 16:27:23.715 +08:00 [INF] Executing endpoint 'backend.Controllers.PokedexController.GetAllPokeApi (backend)'
+2026-12-03 16:27:23.716 +08:00 [INF] Route matched with {action = "GetAllPokeApi", controller = "Pokedex"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[backend.Model.PokemonPagedResult]] GetAllPokeApi(Int32, Int32, System.Threading.CancellationToken) on controller backend.Controllers.PokedexController (backend).
+2026-12-03 16:27:23.717 +08:00 [INF] [GetAllPokeApiAsync] Requesting PokéAPI page with Limit=20, Offset=0
+2026-12-03 16:27:23.718 +08:00 [INF] [GetPokemonListAsync] Requesting list from pokemon?limit=20&offset=0
+2026-12-03 16:27:23.718 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon?*
+2026-12-03 16:27:23.719 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon?*
+2026-12-03 16:27:23.746 +08:00 [INF] Received HTTP response headers after 25.939ms - 200
+2026-12-03 16:27:23.746 +08:00 [INF] End processing HTTP request after 27.8479ms - 200
+2026-12-03 16:27:23.747 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/1/
+2026-12-03 16:27:23.747 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/1/
+2026-12-03 16:27:23.748 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/2/
+2026-12-03 16:27:23.749 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/2/
+2026-12-03 16:27:23.749 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/3/
+2026-12-03 16:27:23.750 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/3/
+2026-12-03 16:27:23.751 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/4/
+2026-12-03 16:27:23.751 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/4/
+2026-12-03 16:27:23.752 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/5/
+2026-12-03 16:27:23.753 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/5/
+2026-12-03 16:27:23.753 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/6/
+2026-12-03 16:27:23.754 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/6/
+2026-12-03 16:27:23.754 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/7/
+2026-12-03 16:27:23.755 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/7/
+2026-12-03 16:27:23.756 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/8/
+2026-12-03 16:27:23.756 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/8/
+2026-12-03 16:27:23.757 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/9/
+2026-12-03 16:27:23.758 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/9/
+2026-12-03 16:27:23.758 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/10/
+2026-12-03 16:27:23.759 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/10/
+2026-12-03 16:27:23.759 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/11/
+2026-12-03 16:27:23.760 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/11/
+2026-12-03 16:27:23.761 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/12/
+2026-12-03 16:27:23.761 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/12/
+2026-12-03 16:27:23.762 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/13/
+2026-12-03 16:27:23.763 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/13/
+2026-12-03 16:27:23.763 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/14/
+2026-12-03 16:27:23.764 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/14/
+2026-12-03 16:27:23.765 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/15/
+2026-12-03 16:27:23.765 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/15/
+2026-12-03 16:27:23.766 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/16/
+2026-12-03 16:27:23.767 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/16/
+2026-12-03 16:27:23.767 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/17/
+2026-12-03 16:27:23.768 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/17/
+2026-12-03 16:27:23.769 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/18/
+2026-12-03 16:27:23.769 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/18/
+2026-12-03 16:27:23.770 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/19/
+2026-12-03 16:27:23.771 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/19/
+2026-12-03 16:27:23.771 +08:00 [INF] Start processing HTTP request GET https://pokeapi.co/api/v2/pokemon/20/
+2026-12-03 16:27:23.772 +08:00 [INF] Sending HTTP request GET https://pokeapi.co/api/v2/pokemon/20/
+2026-12-03 16:27:23.778 +08:00 [INF] Received HTTP response headers after 26.9328ms - 200
+2026-12-03 16:27:23.778 +08:00 [INF] End processing HTTP request after 28.8989ms - 200
+2026-12-03 16:27:23.782 +08:00 [INF] Received HTTP response headers after 29.3282ms - 200
+2026-12-03 16:27:23.783 +08:00 [INF] End processing HTTP request after 31.3766ms - 200
+2026-12-03 16:27:23.784 +08:00 [INF] Received HTTP response headers after 26.2016ms - 200
+2026-12-03 16:27:23.784 +08:00 [INF] Received HTTP response headers after 36.3854ms - 200
+2026-12-03 16:27:23.785 +08:00 [INF] End processing HTTP request after 27.9697ms - 200
+2026-12-03 16:27:23.786 +08:00 [INF] End processing HTTP request after 38.8401ms - 200
+2026-12-03 16:27:23.793 +08:00 [INF] Received HTTP response headers after 33.2556ms - 200
+2026-12-03 16:27:23.793 +08:00 [INF] End processing HTTP request after 35.0932ms - 200
+2026-12-03 16:27:23.802 +08:00 [INF] Received HTTP response headers after 37.3733ms - 200
+2026-12-03 16:27:23.802 +08:00 [INF] Received HTTP response headers after 38.8076ms - 200
+2026-12-03 16:27:23.803 +08:00 [INF] End processing HTTP request after 39.4385ms - 200
+2026-12-03 16:27:23.803 +08:00 [INF] End processing HTTP request after 41.2194ms - 200
+2026-12-03 16:27:23.808 +08:00 [INF] Received HTTP response headers after 52.5183ms - 200
+2026-12-03 16:27:23.809 +08:00 [INF] End processing HTTP request after 54.5179ms - 200
+2026-12-03 16:27:23.810 +08:00 [INF] Received HTTP response headers after 60.7017ms - 200
+2026-12-03 16:27:23.810 +08:00 [INF] Received HTTP response headers after 41.5567ms - 200
+2026-12-03 16:27:23.810 +08:00 [INF] Received HTTP response headers after 53.1166ms - 200
+2026-12-03 16:27:23.811 +08:00 [INF] End processing HTTP request after 62.5078ms - 200
+2026-12-03 16:27:23.811 +08:00 [INF] End processing HTTP request after 44.1576ms - 200
+2026-12-03 16:27:23.812 +08:00 [INF] End processing HTTP request after 56.7166ms - 200
+2026-12-03 16:27:23.819 +08:00 [INF] Received HTTP response headers after 67.2147ms - 200
+2026-12-03 16:27:23.819 +08:00 [INF] Received HTTP response headers after 58.5251ms - 200
+2026-12-03 16:27:23.820 +08:00 [INF] End processing HTTP request after 69.3907ms - 200
+2026-12-03 16:27:23.821 +08:00 [INF] End processing HTTP request after 61.3541ms - 200
+2026-12-03 16:27:23.829 +08:00 [INF] Received HTTP response headers after 63.4284ms - 200
+2026-12-03 16:27:23.831 +08:00 [INF] End processing HTTP request after 65.9574ms - 200
+2026-12-03 16:27:23.835 +08:00 [INF] Received HTTP response headers after 73.4906ms - 200
+2026-12-03 16:27:23.836 +08:00 [INF] End processing HTTP request after 75.5517ms - 200
+2026-12-03 16:27:23.838 +08:00 [INF] Received HTTP response headers after 67.8973ms - 200
+2026-12-03 16:27:23.839 +08:00 [INF] End processing HTTP request after 69.9416ms - 200
+2026-12-03 16:27:23.844 +08:00 [INF] Received HTTP response headers after 71.6354ms - 200
+2026-12-03 16:27:23.845 +08:00 [INF] End processing HTTP request after 73.7219ms - 200
+2026-12-03 16:27:23.864 +08:00 [INF] Received HTTP response headers after 96.4101ms - 200
+2026-12-03 16:27:23.864 +08:00 [INF] End processing HTTP request after 98.429ms - 200
+2026-12-03 16:27:23.868 +08:00 [INF] Received HTTP response headers after 113.3118ms - 200
+2026-12-03 16:27:23.868 +08:00 [INF] End processing HTTP request after 115.1942ms - 200
+2026-12-03 16:27:23.876 +08:00 [INF] Received HTTP response headers after 104.5294ms - 200
+2026-12-03 16:27:23.877 +08:00 [INF] End processing HTTP request after 106.6305ms - 200
+2026-12-03 16:27:24.240 +08:00 [INF] [GetPokemonListAsync] Loaded 20/20 details (TotalCount=1351)
+2026-12-03 16:27:24.241 +08:00 [INF] [GetAllPokeApiAsync] Received 20 PokéAPI entries (TotalCount=1351)
+2026-12-03 16:27:24.242 +08:00 [INF] Executing OkObjectResult, writing value of type 'backend.Model.PokemonPagedResult'.
+2026-12-03 16:27:24.243 +08:00 [INF] Executed action backend.Controllers.PokedexController.GetAllPokeApi (backend) in 526.3609ms
+2026-12-03 16:27:24.243 +08:00 [INF] Executed endpoint 'backend.Controllers.PokedexController.GetAllPokeApi (backend)'
+2026-12-03 16:27:24.244 +08:00 [INF] HTTP GET /Pokedex/pokeapi responded 200 in 529.3866 ms
+2026-12-03 16:27:24.245 +08:00 [INF] Request finished HTTP/1.1 GET http://localhost:5096/Pokedex/pokeapi?limit=20&offset=0 - 200 null application/json; charset=utf-8 532.9681ms
