@@ -1,10 +1,13 @@
-using backend.Services;
 using backend.Interface;
 using backend.Model;
+using backend.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace backend.Controllers;
 
+/// <summary>
+/// Exposes read endpoints for browsing Pokédex data across local/cached records and external PokeAPI queries.
+/// </summary>
 [ApiController]
 [Route("[controller]")]
 [Produces("application/json")]
@@ -18,8 +21,10 @@ public sealed class PokedexController : ControllerBase
     }
 
     /// <summary>
-    /// Gets all Pokédex entries, optionally filtered by name.
+    /// Lists Pokédex summaries, optionally filtered by case-insensitive name search, Pokédex data are created within service layer
     /// </summary>
+    /// <param name="name">Optional Pokémon name filter.</param>
+    /// <param name="cancellationToken">Request cancellation token.</param>
     [HttpGet]
     [ProducesResponseType(typeof(IReadOnlyList<PokemonSummaryDto>), StatusCodes.Status200OK)]
     public async Task<ActionResult<IReadOnlyList<PokemonSummaryDto>>> GetAll(
@@ -31,10 +36,13 @@ public sealed class PokedexController : ControllerBase
     }
 
     /// <summary>
-    /// Gets detailed information for a single Pokémon by ID.
+    /// Fetches full details for a single Pokémon by numeric ID, Pokédex data are created within service layer.
     /// </summary>
+    /// <param name="id">Positive Pokémon identifier.</param>
+    /// <param name="cancellationToken">Request cancellation token.</param>
     [HttpGet("{id:int}")]
     [ProducesResponseType(typeof(PokemonDetailDto), StatusCodes.Status200OK)]
+    [ProducesResponseType(StatusCodes.Status400BadRequest)]
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<PokemonDetailDto>> GetById(
         [FromRoute] int id,
@@ -56,7 +64,7 @@ public sealed class PokedexController : ControllerBase
     }
 
     /// <summary>
-    /// Gets Pokémon entries from the external PokeAPI service.
+    /// Proxies paginated Pokémon listings directly from PokeAPI for upstream exploration/sync.
     /// </summary>
     [HttpGet("pokeapi")]
     [ProducesResponseType(typeof(PokemonPagedResult), StatusCodes.Status200OK)]
@@ -69,7 +77,11 @@ public sealed class PokedexController : ControllerBase
         return Ok(results);
     }
 
+    /// <summary>
+    /// Queries persisted Pokémon records with type filtering and 1-based pagination, Pokemon data are created via SQL Lites, without proper MSSql
+    /// </summary>
     [HttpGet("database")]
+    [ProducesResponseType(typeof(IReadOnlyList<PokemonSummaryDto>), StatusCodes.Status200OK)]
     public async Task<ActionResult<IReadOnlyList<PokemonSummaryDto>>> GetAllPokeDatabaseAsync(
         [FromQuery] string? type = null,
         [FromQuery] int page = 1,
