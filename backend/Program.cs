@@ -1,6 +1,7 @@
 using backend.Interface;
 using backend.Services;
 using backend.Utilities;
+using backend.Repositories;
 using Microsoft.AspNetCore.Cors.Infrastructure;
 using Microsoft.OpenApi;
 using Serilog;
@@ -66,10 +67,18 @@ try
         client.Timeout = TimeSpan.FromSeconds(15);
     });
 
-    // 4. Application Services
+    // 4. Application Services    
+    builder.Services.AddSingleton<PokeDatabaseInitializer>();
+    builder.Services.AddScoped<IPokeDatabaseRepository, PokeDatabaseRepository>();
     builder.Services.AddScoped<IpokedexService, pokedexService>();
 
     WebApplication app = builder.Build();
+
+    using (IServiceScope scope = app.Services.CreateScope())
+    {
+        PokeDatabaseInitializer initializer = scope.ServiceProvider.GetRequiredService<PokeDatabaseInitializer>();
+        await initializer.InitializeAsync();
+    }
 
     // 5. Middleware Pipeline
     if (app.Environment.IsDevelopment())

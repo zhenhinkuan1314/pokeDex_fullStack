@@ -55,17 +55,33 @@ public sealed class PokedexController : ControllerBase
         return Ok(pokemon);
     }
 
-        /// <summary>
-        /// Gets Pokémon entries from the external PokeAPI service.
-        /// </summary>
-        [HttpGet("pokeapi")]
-        [ProducesResponseType(typeof(PokemonPagedResult), StatusCodes.Status200OK)]
-        public async Task<ActionResult<PokemonPagedResult>> GetAllPokeApi(
-            [FromQuery] int limit = 20,
-            [FromQuery] int offset = 0,
-            CancellationToken cancellationToken = default)
-        {
-            PokemonPagedResult results = await _pokedexService.GetAllPokeApiAsync(limit, offset, cancellationToken);
-            return Ok(results);
-        }
+    /// <summary>
+    /// Gets Pokémon entries from the external PokeAPI service.
+    /// </summary>
+    [HttpGet("pokeapi")]
+    [ProducesResponseType(typeof(PokemonPagedResult), StatusCodes.Status200OK)]
+    public async Task<ActionResult<PokemonPagedResult>> GetAllPokeApi(
+        [FromQuery] int limit = 20,
+        [FromQuery] int offset = 0,
+        CancellationToken cancellationToken = default)
+    {
+        PokemonPagedResult results = await _pokedexService.GetAllPokeApiAsync(limit, offset, cancellationToken);
+        return Ok(results);
+    }
+
+    [HttpGet("database")]
+    public async Task<ActionResult<IReadOnlyList<PokemonSummaryDto>>> GetAllPokeDatabaseAsync(
+        [FromQuery] string? type = null,
+        [FromQuery] int page = 1,
+        [FromQuery] int pageSize = 20,
+        CancellationToken cancellationToken = default)
+    {
+        IReadOnlyList<PokemonSummaryDto> items = await _pokedexService.GetAllPokeDatabaseAsync(
+            type,
+            page,
+            pageSize,
+            cancellationToken);
+
+        return Ok(items);
+    }
 }
