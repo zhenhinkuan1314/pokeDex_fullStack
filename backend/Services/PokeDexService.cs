@@ -8,11 +8,16 @@ namespace backend.Services;
 public sealed class pokedexService : IpokedexService
 {
     private readonly PokeApiService _pokeApiService;
+    private readonly IPokeDatabaseRepository _pokeDatabaseRepository;
     private readonly ILogger<pokedexService> _logger;
 
-    public pokedexService(PokeApiService pokeApiService, ILogger<pokedexService> logger)
+    public pokedexService(
+        PokeApiService pokeApiService,
+        IPokeDatabaseRepository pokeDatabaseRepository,
+        ILogger<pokedexService> logger)
     {
         _pokeApiService = pokeApiService;
+        _pokeDatabaseRepository = pokeDatabaseRepository;
         _logger = logger;
     }
 
@@ -126,5 +131,21 @@ public sealed class pokedexService : IpokedexService
             _logger.LogMethodError(ex, $"Failed to fetch PokéAPI page for Limit={limit}, Offset={offset}");
             throw;
         }
+    }
+
+    public Task<IReadOnlyList<PokemonSummaryDto>> GetAllPokeDatabaseAsync(
+    string? typeFilter,
+    int page,
+    int pageSize,
+    CancellationToken cancellationToken = default)
+    {
+        int safePage = page < 1 ? 1 : page;
+        int safePageSize = pageSize < 1 ? 20 : Math.Min(pageSize, 100);
+
+        return _pokeDatabaseRepository.GetAllPokeDatabaseAsync(
+            typeFilter,
+            safePage,
+            safePageSize,
+            cancellationToken);
     }
 }

@@ -65,6 +65,10 @@ To verify backend logic and API behavior using the test suite:
    ```cmd
    dotnet test .\BackendUnitTests\BackendUnitTests.csproj
    ```
+   For per-test pass/fail names, run with normal console verbosity:
+   ```cmd
+   dotnet test .\BackendUnitTests\BackendUnitTests.csproj --logger "console;verbosity=normal"
+   ```
 3. Review the test execution summary and pass/fail results directly in the Command Prompt output.
 
 ---
